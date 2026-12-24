@@ -7,7 +7,7 @@
 const SITE = {
   name: "Jawaad",
   headline: "I edit Shorts and YouTube videos for sports creators.",
-  intro: "Send me raw footage. Get back a cut people watch to the end. Every video here is a full edit, raw to final.",
+  intro: "Send me raw footage. Get back a cut people watch to the end. Almost every video here is a full edit, raw to final.",
 
   // When you have a showreel, paste its link here and it takes the top spot.
   // Until then, the sliding gallery is featured at the top.
@@ -73,7 +73,7 @@ const SITE = {
       channel: "Jawaad Zafar",
       length: "",
       goal: "",
-      work: "",
+      work: "Re-cut from existing footage",
       result: ""
     },
     {
